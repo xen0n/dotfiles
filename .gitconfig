@@ -7,6 +7,8 @@
 	quotepath = false
 #[diff]
 #	algorithm = patience
+[init]
+	defaultBranch = main
 [alias]
 	a = add
 	ai = add -i
@@ -66,8 +68,6 @@
 	version = 2
 [pack]
 	writeReverseIndex = true
-[cinnabar]
-	version-check = 1727956030
 [protocol "file"]
 	allow = always
 [http]
