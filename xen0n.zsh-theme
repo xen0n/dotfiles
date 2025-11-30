@@ -20,7 +20,6 @@ fi
 
 path_sign () {
   git branch >/dev/null 2>/dev/null && echo "%{$fg_bold[magenta]%}±" && return
-  hg root >/dev/null 2>/dev/null && echo "%{$fg_bold[magenta]%}☿" && return
   echo "%{$fg[blue]%}↯"
 }
 
