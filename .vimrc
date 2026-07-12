@@ -26,7 +26,8 @@ Plug 'scrooloose/syntastic'
 Plug 'vim-scripts/Emmet.vim'
 Plug 'tpope/vim-fugitive'
 Plug 'lifepillar/vim-solarized8'
-Plug 'eapache/rainbow_parentheses.vim'
+"Plug 'eapache/rainbow_parentheses.vim'
+Plug 'luochen1990/rainbow'
 Plug 'digitaltoad/vim-jade'
 Plug 'kchmck/vim-coffee-script'
 Plug 'editorconfig/editorconfig-vim'
@@ -125,6 +126,8 @@ if !has('nvim')
 endif
 
 " Rainbow parentheses
+let g:rainbow_active = 1
+if 0
 au VimEnter * RainbowParenthesesToggleAll
 au Syntax * RainbowParenthesesLoadRound
 au Syntax * RainbowParenthesesLoadSquare
@@ -143,6 +146,7 @@ au FileType cmake RainbowParenthesesToggle
 " diff files have no guarantees of balanced parens, so disable rainbow parens
 " on these too
 au FileType diff RainbowParenthesesToggle
+endif
 
 " Go
 let g:go_fmt_command = "goimports"
