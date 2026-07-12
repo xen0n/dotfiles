@@ -127,6 +127,18 @@ endif
 
 " Rainbow parentheses
 let g:rainbow_active = 1
+let g:rainbow_conf = {
+ \ 'separately': {
+ \   'gcc-md': {
+ \     'parentheses': [
+ \       'start=/(/ end=/)/ fold',
+ \       'start=/\[/ end=/\]/ fold',
+ \       'start=/{/ end=/}/ fold contains_prefix= contains=@mdCBraceContent'
+ \     ],
+ \   }
+ \ }
+ \}
+
 if 0
 au VimEnter * RainbowParenthesesToggleAll
 au Syntax * RainbowParenthesesLoadRound
