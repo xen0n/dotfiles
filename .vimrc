@@ -51,6 +51,7 @@ Plug 'xen0n/bpl.vim'
 Plug 'xen0n/xen0n-lyrics'
 Plug 'xen0n/maidata.vim'
 Plug 'xen0n/vim-asm-loongarch'
+Plug 'xen0n/gcc-md.vim'
 
 call plug#end()
 
