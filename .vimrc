@@ -17,7 +17,7 @@ if has('nvim')
     Plug 'neoclide/coc.nvim', {'branch': 'release'}
 else
     Plug 'Lokaltog/powerline'
-    Plug 'Valloric/YouCompleteMe'
+    Plug 'ycm-core/YouCompleteMe'
 endif
 
 Plug 'tpope/vim-sensible'
